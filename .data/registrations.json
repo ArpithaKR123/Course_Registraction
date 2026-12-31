@@ -1,0 +1,29 @@
+[
+  {
+    "registrationId": "SRP-2026-E7D946",
+    "fullName": "Ananya Sharma",
+    "dob": "2001-05-14",
+    "gender": "Female",
+    "email": "ananya.sharma@example.com",
+    "mobile": "+91 98765 43210",
+    "address": "42 MG Road, Indiranagar",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "pinCode": "560038",
+    "qualification": "Bachelor's Degree (B.Tech / B.Sc / B.A / B.Com)",
+    "course": "Computer Science & Artificial Intelligence",
+    "photoDataUrl": "",
+    "photoName": "",
+    "submittedAt": "2026-12-30T17:48:27.963Z",
+    "passwordProtected": true,
+    "passwordHash": "27e2be8a86d3c1db646469373d419f7df68b523f45a5b95696950c06099dc6548c12bdc5bc47642811672f29cf464dc35c21f48d8f771b327df76ac26b22e8fb",
+    "passwordSalt": "cf1df499f38c4a586c0b418c5ae5b37a",
+    "tracking": {
+      "completedModuleIds": [
+        "cs-mod-1"
+      ],
+      "notes": "Complete recursion practice set by Friday.",
+      "lastUpdatedAt": "2026-12-30T17:59:11.583Z"
+    }
+  }
+]

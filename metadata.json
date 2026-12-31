@@ -1,0 +1,6 @@
+{
+  "name": "Smart Registration Portal",
+  "description": "Modern online application and registration portal with interactive validation, profile photo upload, server-side processing, confirmation profile cards, printable receipts, and ready-to-deploy PHP source files.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
