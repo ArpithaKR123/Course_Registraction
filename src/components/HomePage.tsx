@@ -83,7 +83,7 @@ export default function HomePage({ onNavigate }: HomePageProps) {
           <div className="glass-panel-strong relative h-full min-h-[300px] overflow-hidden rounded-3xl p-2.5">
             <div className="relative h-full w-full overflow-hidden rounded-[20px] bg-gradient-to-br from-blue-50 via-indigo-50 to-violet-100">
               <img
-                src="/src/assets/images/hero_portal_visual_1798652669143.jpg"
+                src={`${import.meta.env.BASE_URL}src/assets/images/hero_portal_visual_1798652669143.jpg`}
                 alt="Translucent blue, indigo, and frosted white architectural glass planes"
                 referrerPolicy="no-referrer"
                 className="h-full w-full object-cover"
@@ -119,7 +119,7 @@ export default function HomePage({ onNavigate }: HomePageProps) {
           <div className="grid grid-cols-1 items-stretch lg:grid-cols-12">
             <div className="relative min-h-[260px] bg-gradient-to-br from-blue-100 to-violet-100 lg:col-span-7">
               <img
-                src="/src/assets/images/campus_innovation_banner_1798652668607.jpg"
+                src={`${import.meta.env.BASE_URL}src/assets/images/campus_innovation_banner_1798652668607.jpg`}
                 alt="Modern bright glass university atrium with sweeping white staircases"
                 referrerPolicy="no-referrer"
                 className="h-full w-full object-cover"

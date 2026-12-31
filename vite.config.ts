@@ -4,9 +4,14 @@ import fs from 'fs';
 import path from 'path';
 import {defineConfig} from 'vite';
 
-export default defineConfig(() => {
+export default defineConfig(({command}) => {
+  const base =
+    process.env.VITE_BASE_PATH ||
+    (command === 'build' && process.env.GITHUB_ACTIONS === 'true'
+      ? '/Course_Registraction/'
+      : '/');
   return {
-     base: '/Course_Registraction/',
+    base,
     plugins: [
       react(),
       tailwindcss(),

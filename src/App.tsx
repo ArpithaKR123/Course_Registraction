@@ -15,10 +15,24 @@ interface LocationState {
 }
 
 const RECENT_STORAGE_KEY = 'srp_recent_registrations_v1';
+const APP_BASE = (import.meta.env.BASE_URL || '/').replace(/\/+$/, '');
+
+function stripBase(pathname: string): string {
+  if (APP_BASE && (pathname === APP_BASE || pathname.startsWith(`${APP_BASE}/`))) {
+    const stripped = pathname.slice(APP_BASE.length);
+    return stripped.startsWith('/') ? stripped : `/${stripped}`;
+  }
+  return pathname || '/';
+}
+
+function withBase(path: string): string {
+  const normalized = path.startsWith('/') ? path : `/${path}`;
+  return `${APP_BASE}${normalized}` || '/';
+}
 
 function readLocation(): LocationState {
   return {
-    pathname: window.location.pathname || '/',
+    pathname: stripBase(window.location.pathname || '/'),
     search: window.location.search || '',
   };
 }
@@ -50,8 +64,9 @@ export default function App() {
   }, []);
 
   const navigate = useCallback((to: string) => {
-    if (window.location.pathname + window.location.search !== to) {
-      window.history.pushState(null, '', to);
+    const targetUrl = withBase(to);
+    if (window.location.pathname + window.location.search !== targetUrl) {
+      window.history.pushState(null, '', targetUrl);
     }
     setLocation(readLocation());
     window.scrollTo({ top: 0, behavior: 'smooth' });
